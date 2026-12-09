@@ -1,0 +1,6 @@
+# Libraries needed by app.py.
+# "~=" means: use this version or a newer one with the same major number
+# (for example ~=1.68 accepts 1.68, 1.69 ... but not 2.0).
+streamlit~=1.68
+google-genai~=3.8
+plotly~=7.2
